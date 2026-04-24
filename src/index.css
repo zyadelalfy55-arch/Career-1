@@ -1,0 +1,13 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:slnt,wght,CRSV,ELSH@-8,100..900,1,8.2&family=Dancing+Script:wght@400..700&display=swap');
+
+:root {
+  --main-color: #275c45;
+  --secondary-color: #01a84d;
+  --wh-color: #fff;
+}
+
+body {
+  background-color: var(--wh-color);
+  font-family: 'Bitcount Grid Double', system-ui;
+}

@@ -1,0 +1,24 @@
+.nav-perent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0px;
+}
+.links {
+  list-style: none;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  padding-top: 14px;
+}
+.group-btns {
+  border: none;
+  padding-top: 0px;
+}
+.Navcontent {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px;
+}
